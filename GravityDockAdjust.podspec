@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |spec|
   spec.name         = "GravityDockAdjust"
-  spec.version      = "1.0.0"
+  spec.version      = "1.0.1"
   spec.summary      = "用于广告效果归因和事件统计的一站式SDK。"
   spec.description  = <<-DESC
   引力引擎 SDK 通过 Adjust 记录归因、事件与广告收入，辅助广告效果分析和商业决策。
@@ -21,7 +21,7 @@ Pod::Spec.new do |spec|
   spec.platform     = :ios, "12.0"
   spec.swift_version = "5.0"
   spec.dependency 'GravityDockSDK', '>= 1.0.2'
-  spec.dependency 'Adjust', '~> 5.9.0'
+  spec.dependency 'Adjust', '~> 5.8.2'
   spec.vendored_frameworks = "GravityDockAdjust.xcframework"
   spec.libraries = "c++"
   spec.requires_arc  = true
